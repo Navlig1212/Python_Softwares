@@ -1,12 +1,20 @@
+import pyautogui
+import time
 import os
-from pyautogui import click, press, locateCenterOnScreen
+import sys
 
-caminho_imagem = os.path.join(os.path.dirname(__file__), "googletranslate.png")
-loc_google = locateCenterOnScreen(caminho_imagem, confidence=0.8)
-click(loc_google)
-press('right')
-press('tab')
-press('tab')
-press('enter')
+# pega o caminho da pasta do .exe ou .py
+if getattr(sys, 'frozen', False):
+    base_path = sys._MEIPASS  # quando vira .exe
+else:
+    base_path = os.path.dirname(__file__)  # quando roda como .py
 
+image_path = os.path.join(base_path, "googletranslate.png")
 
+loc = pyautogui.locateCenterOnScreen(image_path, confidence=0.9)
+
+pyautogui.click(loc)
+pyautogui.press('right')
+pyautogui.press('tab')
+pyautogui.press('tab')
+pyautogui.press('enter')
