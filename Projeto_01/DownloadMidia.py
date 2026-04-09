@@ -1,6 +1,7 @@
 import yt_dlp as yt
 import os
 
+#Inicio
 # Caminho base (funciona no .py e no .exe)
 base = os.path.dirname(os.path.abspath(__file__))
 caminho_ffmpeg = os.path.join(base, 'ffmpeg', 'bin')
