@@ -11,6 +11,7 @@ else:
 
 image_path = os.path.join(base_path, "googletranslate.png")
 
+#Localizar a imagem
 loc = pyautogui.locateCenterOnScreen(image_path, confidence=0.9)
 
 pyautogui.click(loc)
