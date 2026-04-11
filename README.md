@@ -1,4 +1,5 @@
 # Projetos Python
   Criados e gerenciados por Navlig
   
-  GustavoGuanabara Perfil  [Clique aqui](https://github.com/gustavoguanabara)
+ ## Parceiro Python:
+ - [0chustaff](https://github.com/0chustaff)
