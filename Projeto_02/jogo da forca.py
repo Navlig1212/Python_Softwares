@@ -100,6 +100,7 @@ while True:
             break
         elif repeat == "N":
             print("Obrigado por jogar! Até a próxima.")
+            input('Pressione Enter para fechar')
             exit()
                 
         else:
